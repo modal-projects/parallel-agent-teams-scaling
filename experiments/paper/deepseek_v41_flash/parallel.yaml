@@ -1,0 +1,21 @@
+# Parallel agents, DeepSeek V4.1 Flash: 100 independent 12 h agents on each of the 7 tasks it ran.
+# See experiments/paper/README.md for which figure each spec feeds.
+name: deepseek_parallel
+group: paper
+backend: modal
+tasks:
+  - edgebench/borden-source-inversion
+  - edgebench/graph-node-classification
+  - edgebench/carleson-formalization
+  - mlsbench/mlsys-moe-load-balance
+  - kernelbench/kda-chunk-forward
+  - kernelbench/swinmlp-bf16
+  - topopt/multiscale-cantilever
+agent:
+  cli: claude
+  model: deepseek-ai/DeepSeek-V4.1-Flash
+  base_url: ${DEEPSEEK_BASE_URL}     # a server with an Anthropic Messages API (e.g. SGLang)
+  websearch: false
+agent_timeout_s: 43200                # 12 h per agent
+repeat: 100                          # samples per task (agents, or teams)
+workers: 100                         # samples running at once

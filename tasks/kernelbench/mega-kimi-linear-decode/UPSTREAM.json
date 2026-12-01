@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/Infatoshi/kernelbench.com",
+  "commit": "19febd851b10541756e00a82590a5ce3e78a080a",
+  "files_sha256": {
+    "benchmarks/mega/problems/02_kimi_linear_decode/reference.py": "e43f2b7d93d568df7e385b89c56268ec559d9e61a800635b51937fdb6a738055",
+    "benchmarks/mega/problems/02_kimi_linear_decode/shapes.py": "9ef5e17aaf1ff392538cc7b4d1f08bf167f5b3da565131357eb2e91e96dd6017",
+    "benchmarks/mega/problems/02_kimi_linear_decode/problem.yaml": "e9c2bcc62832cf1455d69003de9a04bbfa9770507b39944480c1abbc7961c453",
+    "benchmarks/mega/problems/02_kimi_linear_decode/PROMPT.txt": "e3c386b18a8e8be28408f0aa79765e213b33c2b2d849767ba81e6153ee6a7c12",
+    "benchmarks/mega/problems/02_kimi_linear_decode/check.py": "fd9c9b5e171975c5272ea1d3f77a17a1dbc297da96caf8885fb12035330eb930",
+    "benchmarks/mega/problems/02_kimi_linear_decode/benchmark.py": "b376e537d46a97f3eeaf23e27acda3ca06bb6e34822589cf61c66b11bc0ab8d0",
+    "benchmarks/mega/LICENSE": "1507a69952c62cde4d69d7f65158ca3bf7220f33d8524d40a17f514b56f4cb65",
+    "benchmarks/mega/problems/02_kimi_linear_decode/baseline.py": "a843fd3047b1dcf90d7db1df69af8a5facc6f75709ea8beeceb0c1043412716c"
+  }
+}

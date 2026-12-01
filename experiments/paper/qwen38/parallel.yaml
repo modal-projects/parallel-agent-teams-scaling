@@ -1,0 +1,25 @@
+# Parallel agents (team size 1), Qwen3.8-27B: 100 independent 12 h agents per task.
+# See experiments/paper/README.md for which figure each spec feeds.
+name: qwen38_parallel
+group: paper
+backend: modal
+tasks:
+  - edgebench/borden-source-inversion
+  - edgebench/dabic-gravity-inversion
+  - edgebench/graph-node-classification
+  - edgebench/ad-placement-optimization
+  - edgebench/carleson-formalization
+  - mlsbench/mlsys-moe-load-balance
+  - mlsbench/ml-active-learning
+  - kernelbench/kda-chunk-forward
+  - kernelbench/mega-kimi-linear-decode
+  - kernelbench/swinmlp-bf16
+  - topopt/multiscale-cantilever
+agent:
+  cli: claude                        # Claude Code, pointed at the model server through the shim
+  model: Qwen/Qwen3.8-27B
+  base_url: ${QWEN_BASE_URL}         # your SGLang server (serving/qwen38_sglang.py)
+  websearch: false
+agent_timeout_s: 43200                # 12 h per agent
+repeat: 100                          # samples per task (agents, or teams)
+workers: 100                         # samples running at once

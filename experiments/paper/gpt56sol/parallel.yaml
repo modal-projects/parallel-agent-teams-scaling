@@ -1,0 +1,25 @@
+# Parallel agents, GPT-5.6-sol through the Codex CLI (the equal-cost comparison): 5 agents per task
+# (the paper has 10 on Borden and Dabic).
+# Needs OPENAI_API_KEY, or a ChatGPT login's ~/.codex/auth.json (CODEX_AUTH_JSON for --detach).
+# See experiments/paper/README.md for which figure each spec feeds.
+name: gpt56sol_parallel
+group: paper
+backend: modal
+tasks:
+  - edgebench/borden-source-inversion
+  - edgebench/dabic-gravity-inversion
+  - edgebench/graph-node-classification
+  - edgebench/ad-placement-optimization
+  - edgebench/carleson-formalization
+  - mlsbench/mlsys-moe-load-balance
+  - mlsbench/ml-active-learning
+  - kernelbench/kda-chunk-forward
+agent:
+  cli: codex
+  model: gpt-5.6-sol
+  version: "0.151.0"                 # older codex builds reject this model
+  reasoning: high
+  websearch: false
+agent_timeout_s: 43200                # 12 h per agent
+repeat: 5                          # samples per task (agents, or teams)
+workers: 5                         # samples running at once

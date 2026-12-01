@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Parallel teams of ten against parallel agents</title>
+<desc id="d">Averaged over 11 tasks and relative to the best of 10 parallel agents, the best score of 100 agents is 1.19 as parallel agents and 1.58 as ten teams of ten. Per task, teams change the score at 100 agents by +188% on Carleson Formalization, +40% on KDA Chunk Forward, +32% on SwinMLP BF16, +22% on Borden Source Inversion, +17% on Graph Node Classification, +9% on MoE Load Balance, +4% on Dabic Gravity Inversion, +2% on Multiscale Cantilever, +1% on Ad Placement Optimization, −2% on Active Learning, −8% on Kimi-Linear Decode.</desc>
+<style>
+.h{font-size:15px;font-weight:600;fill:#1f2328} .s{font-size:12.5px;fill:#59636e} .a{font-size:12px;fill:#818b98} .n{font-size:13px;fill:#59636e} .v{font-size:13px;font-weight:600;fill:#1f2328;font-variant-numeric:tabular-nums} .e{font-size:16px;font-weight:600;fill:#1f2328} .g{stroke:#d1d9e0;stroke-width:1;fill:none}
+</style>
+<text class="h" x="0" y="20">Best score as agents are added</text>
+<text class="s" x="0" y="40">Mean of 11 tasks · 1.0× = best of 10 parallel agents</text>
+<path class="g" d="M44,318 H344"/>
+<text class="a" x="34" y="322" text-anchor="end">1.0×</text>
+<path class="g" d="M44,238 H344"/>
+<text class="a" x="34" y="242" text-anchor="end">1.2×</text>
+<path class="g" d="M44,158 H344"/>
+<text class="a" x="34" y="162" text-anchor="end">1.4×</text>
+<path class="g" d="M44,78 H344"/>
+<text class="a" x="34" y="82" text-anchor="end">1.6×</text>
+<text class="a" x="44" y="338" text-anchor="middle">10</text>
+<text class="a" x="77.3" y="338" text-anchor="middle">20</text>
+<text class="a" x="110.7" y="338" text-anchor="middle">30</text>
+<text class="a" x="144" y="338" text-anchor="middle">40</text>
+<text class="a" x="177.3" y="338" text-anchor="middle">50</text>
+<text class="a" x="210.7" y="338" text-anchor="middle">60</text>
+<text class="a" x="244" y="338" text-anchor="middle">70</text>
+<text class="a" x="277.3" y="338" text-anchor="middle">80</text>
+<text class="a" x="310.7" y="338" text-anchor="middle">90</text>
+<text class="a" x="344" y="338" text-anchor="middle">100</text>
+<text class="a" x="194" y="360" text-anchor="middle">Total agents</text>
+<polygon points="44.0,276.4 47.3,267.6 50.7,259.5 54.0,252.0 57.3,245.1 60.7,238.7 64.0,232.7 67.3,227.2 70.7,222.1 74.0,217.2 77.3,212.7 80.7,208.5 84.0,204.6 87.3,200.9 90.7,197.4 94.0,194.0 97.3,190.8 100.7,187.8 104.0,184.8 107.3,182.0 110.7,179.2 114.0,176.6 117.3,174.0 120.7,171.6 124.0,169.2 127.3,166.9 130.7,164.6 134.0,162.4 137.3,160.3 140.7,158.2 144.0,156.2 147.3,154.3 150.7,152.4 154.0,150.5 157.3,148.7 160.7,146.9 164.0,145.2 167.3,143.5 170.7,141.8 174.0,140.2 177.3,138.6 180.7,137.1 184.0,135.5 187.3,134.0 190.7,132.6 194.0,131.1 197.3,129.7 200.7,128.3 204.0,126.9 207.3,125.6 210.7,124.3 214.0,123.0 217.3,121.7 220.7,120.5 224.0,119.3 227.3,118.0 230.7,116.9 234.0,115.7 237.3,114.6 240.7,113.4 244.0,112.3 247.3,111.2 250.7,110.2 254.0,109.1 257.3,108.1 260.7,107.1 264.0,106.1 267.3,105.1 270.7,104.1 274.0,103.2 277.3,102.3 280.7,101.3 284.0,100.4 287.3,99.6 290.7,98.7 294.0,97.8 297.3,97.0 300.7,96.2 304.0,95.4 307.3,94.6 310.7,93.8 314.0,93.1 317.3,92.3 320.7,91.6 324.0,90.9 327.3,90.2 330.7,89.6 334.0,88.9 337.3,88.2 340.7,87.6 344.0,86.9 344.0,240.3 340.7,240.6 337.3,240.9 334.0,241.2 330.7,241.5 327.3,241.8 324.0,242.1 320.7,242.4 317.3,242.7 314.0,243.0 310.7,243.4 307.3,243.7 304.0,244.0 300.7,244.4 297.3,244.7 294.0,245.1 290.7,245.5 287.3,245.9 284.0,246.2 280.7,246.6 277.3,247.0 274.0,247.4 270.7,247.8 267.3,248.2 264.0,248.7 260.7,249.1 257.3,249.5 254.0,250.0 250.7,250.4 247.3,250.9 244.0,251.3 240.7,251.8 237.3,252.3 234.0,252.8 230.7,253.3 227.3,253.8 224.0,254.3 220.7,254.9 217.3,255.4 214.0,255.9 210.7,256.5 207.3,257.1 204.0,257.6 200.7,258.2 197.3,258.8 194.0,259.4 190.7,260.1 187.3,260.7 184.0,261.3 180.7,262.0 177.3,262.7 174.0,263.4 170.7,264.1 167.3,264.8 164.0,265.5 160.7,266.2 157.3,267.0 154.0,267.8 150.7,268.6 147.3,269.4 144.0,270.2 140.7,271.1 137.3,272.0 134.0,272.9 130.7,273.8 127.3,274.8 124.0,275.7 120.7,276.7 117.3,277.8 114.0,278.8 110.7,280.0 107.3,281.1 104.0,282.3 100.7,283.5 97.3,284.7 94.0,286.1 90.7,287.4 87.3,288.9 84.0,290.4 80.7,291.9 77.3,293.6 74.0,295.4 70.7,297.3 67.3,299.3 64.0,301.4 60.7,303.7 57.3,306.1 54.0,308.7 50.7,311.6 47.3,314.6 44.0,318.0" fill="#29499e" fill-opacity="0.10"/>
+<polyline points="44.0,318.0 47.3,314.6 50.7,311.6 54.0,308.7 57.3,306.1 60.7,303.7 64.0,301.4 67.3,299.3 70.7,297.3 74.0,295.4 77.3,293.6 80.7,291.9 84.0,290.4 87.3,288.9 90.7,287.4 94.0,286.1 97.3,284.7 100.7,283.5 104.0,282.3 107.3,281.1 110.7,280.0 114.0,278.8 117.3,277.8 120.7,276.7 124.0,275.7 127.3,274.8 130.7,273.8 134.0,272.9 137.3,272.0 140.7,271.1 144.0,270.2 147.3,269.4 150.7,268.6 154.0,267.8 157.3,267.0 160.7,266.2 164.0,265.5 167.3,264.8 170.7,264.1 174.0,263.4 177.3,262.7 180.7,262.0 184.0,261.3 187.3,260.7 190.7,260.1 194.0,259.4 197.3,258.8 200.7,258.2 204.0,257.6 207.3,257.1 210.7,256.5 214.0,255.9 217.3,255.4 220.7,254.9 224.0,254.3 227.3,253.8 230.7,253.3 234.0,252.8 237.3,252.3 240.7,251.8 244.0,251.3 247.3,250.9 250.7,250.4 254.0,250.0 257.3,249.5 260.7,249.1 264.0,248.7 267.3,248.2 270.7,247.8 274.0,247.4 277.3,247.0 280.7,246.6 284.0,246.2 287.3,245.9 290.7,245.5 294.0,245.1 297.3,244.7 300.7,244.4 304.0,244.0 307.3,243.7 310.7,243.4 314.0,243.0 317.3,242.7 320.7,242.4 324.0,242.1 327.3,241.8 330.7,241.5 334.0,241.2 337.3,240.9 340.7,240.6 344.0,240.3" fill="none" stroke="#8a8a85" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="44.0,276.4 47.3,267.6 50.7,259.5 54.0,252.0 57.3,245.1 60.7,238.7 64.0,232.7 67.3,227.2 70.7,222.1 74.0,217.2 77.3,212.7 80.7,208.5 84.0,204.6 87.3,200.9 90.7,197.4 94.0,194.0 97.3,190.8 100.7,187.8 104.0,184.8 107.3,182.0 110.7,179.2 114.0,176.6 117.3,174.0 120.7,171.6 124.0,169.2 127.3,166.9 130.7,164.6 134.0,162.4 137.3,160.3 140.7,158.2 144.0,156.2 147.3,154.3 150.7,152.4 154.0,150.5 157.3,148.7 160.7,146.9 164.0,145.2 167.3,143.5 170.7,141.8 174.0,140.2 177.3,138.6 180.7,137.1 184.0,135.5 187.3,134.0 190.7,132.6 194.0,131.1 197.3,129.7 200.7,128.3 204.0,126.9 207.3,125.6 210.7,124.3 214.0,123.0 217.3,121.7 220.7,120.5 224.0,119.3 227.3,118.0 230.7,116.9 234.0,115.7 237.3,114.6 240.7,113.4 244.0,112.3 247.3,111.2 250.7,110.2 254.0,109.1 257.3,108.1 260.7,107.1 264.0,106.1 267.3,105.1 270.7,104.1 274.0,103.2 277.3,102.3 280.7,101.3 284.0,100.4 287.3,99.6 290.7,98.7 294.0,97.8 297.3,97.0 300.7,96.2 304.0,95.4 307.3,94.6 310.7,93.8 314.0,93.1 317.3,92.3 320.7,91.6 324.0,90.9 327.3,90.2 330.7,89.6 334.0,88.9 337.3,88.2 340.7,87.6 344.0,86.9" fill="none" stroke="#29499e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="344" cy="240.3" r="5.5" fill="#8a8a85" stroke="#ffffff" stroke-width="2"/>
+<text class="e" x="360" y="245.8">1.19×</text>
+<text class="s" x="360" y="263.3">Parallel agents</text>
+<circle cx="344" cy="86.9" r="5.5" fill="#29499e" stroke="#ffffff" stroke-width="2"/>
+<text class="e" x="360" y="92.4">1.58×</text>
+<text class="s" x="360" y="109.9">Parallel teams of ten</text>
+<text class="h" x="540" y="20">Gain from teams at 100 agents</text>
+<text class="s" x="540" y="40">Ten teams of ten against the best of 100 parallel agents</text>
+<path class="g" d="M742,65 V331"/>
+<text class="n" x="712" y="82.5" text-anchor="end">Carleson Formalization</text>
+<path d="M742,73 H873 L869,83 H742 Z" fill="#29499e"/>
+<path d="M878,73 H891 Q895,73 895,77 V79 Q895,83 891,83 H874 Z" fill="#29499e"/>
+<text class="v" x="960" y="82.5" text-anchor="end">+188%</text>
+<text class="n" x="712" y="106.5" text-anchor="end">KDA Chunk Forward</text>
+<path d="M742,97 H839.5 Q843.5,97 843.5,101 V103 Q843.5,107 839.5,107 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="106.5" text-anchor="end">+40%</text>
+<text class="n" x="712" y="130.5" text-anchor="end">SwinMLP BF16</text>
+<path d="M742,121 H820.5 Q824.5,121 824.5,125 V127 Q824.5,131 820.5,131 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="130.5" text-anchor="end">+32%</text>
+<text class="n" x="712" y="154.5" text-anchor="end">Borden Source Inversion</text>
+<path d="M742,145 H794.3 Q798.3,145 798.3,149 V151 Q798.3,155 794.3,155 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="154.5" text-anchor="end">+22%</text>
+<text class="n" x="712" y="178.5" text-anchor="end">Graph Node Classification</text>
+<path d="M742,169 H780.5 Q784.5,169 784.5,173 V175 Q784.5,179 780.5,179 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="178.5" text-anchor="end">+17%</text>
+<text class="n" x="712" y="202.5" text-anchor="end">MoE Load Balance</text>
+<path d="M742,193 H762.2 Q766.2,193 766.2,197 V199 Q766.2,203 762.2,203 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="202.5" text-anchor="end">+9%</text>
+<text class="n" x="712" y="226.5" text-anchor="end">Dabic Gravity Inversion</text>
+<path d="M742,217 H749.5 Q753.5,217 753.5,221 V223 Q753.5,227 749.5,227 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="226.5" text-anchor="end">+4%</text>
+<text class="n" x="712" y="250.5" text-anchor="end">Multiscale Cantilever</text>
+<path d="M742,241 H744.2 Q746.3,241 746.3,243.2 V248.8 Q746.3,251 744.2,251 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="250.5" text-anchor="end">+2%</text>
+<text class="n" x="712" y="274.5" text-anchor="end">Ad Placement Optimization</text>
+<path d="M742,265 H742.8 Q743.7,265 743.7,265.8 V274.2 Q743.7,275 742.8,275 H742 Z" fill="#29499e"/>
+<text class="v" x="960" y="274.5" text-anchor="end">+1%</text>
+<text class="n" x="712" y="298.5" text-anchor="end">Active Learning</text>
+<path d="M742,289 H739.9 Q737.7,289 737.7,291.1 V296.9 Q737.7,299 739.9,299 H742 Z" fill="#8a8a85"/>
+<text class="v" x="960" y="298.5" text-anchor="end">−2%</text>
+<text class="n" x="712" y="322.5" text-anchor="end">Kimi-Linear Decode</text>
+<path d="M742,313 H724.9 Q720.9,313 720.9,317 V319 Q720.9,323 724.9,323 H742 Z" fill="#8a8a85"/>
+<text class="v" x="960" y="322.5" text-anchor="end">−8%</text>
+<text class="a" x="540" y="360">Teams lead on 9 of 11 tasks · mean +28% · median +9%</text>
+</svg>

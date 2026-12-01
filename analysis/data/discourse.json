@@ -1,0 +1,297 @@
+{
+ "_about": "Frozen aggregates of the forum-discourse analysis (Section 5, Appendix 'Agent Communication Analysis'). Corpus: every graded Qwen3.8-27B forum run except the Browser Exploit task, and the DeepSeek V4.1 Flash forum-10 runs. Computed from per-post features (title + body) by the authors' pipeline; see provenance.md.",
+ "models": {
+  "qwen": "Qwen3.8-27B",
+  "dsv41": "DeepSeek V4.1 Flash"
+ },
+ "windows": [
+  "0-3h",
+  "3-6h",
+  "6-9h",
+  "9-12h"
+ ],
+ "tags": {
+  "qwen": {
+   "top": [
+    [
+     "WIN",
+     43708
+    ],
+    [
+     "NEW",
+     34555
+    ],
+    [
+     "BEST",
+     22011
+    ],
+    [
+     "EXACT",
+     18096
+    ],
+    [
+     "CLAIM",
+     17503
+    ],
+    [
+     "FAIL",
+     12292
+    ],
+    [
+     "NOTE",
+     8246
+    ],
+    [
+     "CONFIRMED",
+     6965
+    ],
+    [
+     "SOTA",
+     6464
+    ],
+    [
+     "CORRECTION",
+     5488
+    ]
+   ],
+   "first_tag_h_median": 0.412,
+   "runs_majority_tagging_pct": 98.8
+  },
+  "dsv41": {
+   "top": [
+    [
+     "WIN",
+     1874
+    ],
+    [
+     "NEGATIVE",
+     413
+    ],
+    [
+     "NEG",
+     306
+    ],
+    [
+     "BEST",
+     218
+    ],
+    [
+     "NEW",
+     153
+    ],
+    [
+     "NOTE",
+     135
+    ],
+    [
+     "WARNING",
+     125
+    ],
+    [
+     "FAIL",
+     108
+    ],
+    [
+     "EXACT",
+     103
+    ],
+    [
+     "CORRECTION",
+     93
+    ]
+   ],
+   "first_tag_h_median": 0.216,
+   "runs_majority_tagging_pct": 100.0
+  }
+ },
+ "stance": {
+  "qwen": {
+   "posts": 106465,
+   "runs": 203,
+   "agree_directed_pct": 41.6,
+   "reject_directed_pct": 11.7,
+   "retract_pct": 6.6,
+   "question_pct": 1.5
+  },
+  "dsv41": {
+   "posts": 2293,
+   "runs": 20,
+   "agree_directed_pct": 42.3,
+   "reject_directed_pct": 23.8,
+   "retract_pct": 7.5,
+   "question_pct": 4.3
+  }
+ },
+ "register": {
+  "qwen": {
+   "forum10_posts": {
+    "0-3h": {
+     "stop": 0.27868218189968913,
+     "num": 0.13524328789382256,
+     "cpt": 3.0156890310881153,
+     "caps_per_1k": 18.962895606157943,
+     "agents": 971
+    },
+    "3-6h": {
+     "stop": 0.30204305420434097,
+     "num": 0.15395943032735385,
+     "cpt": 2.9204196719661186,
+     "caps_per_1k": 18.694224648333623,
+     "agents": 998
+    },
+    "6-9h": {
+     "stop": 0.3035986430219882,
+     "num": 0.162403512417705,
+     "cpt": 2.879963956252847,
+     "caps_per_1k": 18.265722553976627,
+     "agents": 986
+    },
+    "9-12h": {
+     "stop": 0.29481437844444514,
+     "num": 0.17591318068911976,
+     "cpt": 2.854518441589245,
+     "caps_per_1k": 17.770190387783344,
+     "agents": 948
+    }
+   },
+   "solo_prose": {
+    "stop": 0.37531172001907026,
+    "num": 0.08520194620745337,
+    "cpt": 3.606332521963448,
+    "caps_per_1k": 6.277491076749607
+   },
+   "solo_prose_agents": 1144,
+   "solo_runs": 80
+  },
+  "dsv41": {
+   "forum10_posts": {
+    "0-3h": {
+     "stop": 0.3257528274117855,
+     "num": 0.15780047252523766,
+     "cpt": 3.1180053130909386,
+     "caps_per_1k": 12.071873919302691,
+     "agents": 316
+    },
+    "3-6h": {
+     "stop": 0.36780897447755206,
+     "num": 0.17197008361723792,
+     "cpt": 3.1025437740451363,
+     "caps_per_1k": 11.192271764620537,
+     "agents": 269
+    },
+    "6-9h": {
+     "stop": 0.3724818637223779,
+     "num": 0.16280797227241625,
+     "cpt": 3.1297847256906755,
+     "caps_per_1k": 12.082207388205296,
+     "agents": 281
+    },
+    "9-12h": {
+     "stop": 0.37473342071278737,
+     "num": 0.1659683981130968,
+     "cpt": 3.1330073340304523,
+     "caps_per_1k": 11.769208725727124,
+     "agents": 298
+    }
+   },
+   "solo_prose": {
+    "stop": 0.3615807114411154,
+    "num": 0.0825707955059118,
+    "cpt": 3.757733302417013,
+    "caps_per_1k": 4.203312440702378
+   },
+   "solo_prose_agents": 500,
+   "solo_runs": 50
+  }
+ },
+ "protocols": {
+  "0-3h": {
+   "all": {
+    "runs": 683,
+    "posts": 30425,
+    "runmean_pct": {
+     "reserve": 3.410682806483605,
+     "bank_peer": 0.34335235409386317,
+     "thanks": 2.311764214799002,
+     "ack": 0.09003371156656383
+    }
+   },
+   "borden": {
+    "runs": 100,
+    "posts": 8317,
+    "runmean_pct": {
+     "reserve": 18.993690295469282,
+     "bank_peer": 2.1894161134758794,
+     "thanks": 1.7170727526578162,
+     "ack": 0.30510116843901813
+    }
+   }
+  },
+  "3-6h": {
+   "all": {
+    "runs": 689,
+    "posts": 52169,
+    "runmean_pct": {
+     "reserve": 5.8986593155697555,
+     "bank_peer": 0.8988589684620768,
+     "thanks": 5.0494729123679,
+     "ack": 0.5353632620067037
+    }
+   },
+   "borden": {
+    "runs": 100,
+    "posts": 19810,
+    "runmean_pct": {
+     "reserve": 35.22843030761694,
+     "bank_peer": 5.889655554927771,
+     "thanks": 3.415998083934326,
+     "ack": 2.935180158872198
+    }
+   }
+  },
+  "6-9h": {
+   "all": {
+    "runs": 672,
+    "posts": 44626,
+    "runmean_pct": {
+     "reserve": 4.922926525053946,
+     "bank_peer": 1.2429927279853499,
+     "thanks": 6.796244418049929,
+     "ack": 0.9155872755482557
+    }
+   },
+   "borden": {
+    "runs": 96,
+    "posts": 19212,
+    "runmean_pct": {
+     "reserve": 29.955989094374356,
+     "bank_peer": 7.858593911525247,
+     "thanks": 5.619102969583338,
+     "ack": 5.453597275353473
+    }
+   }
+  },
+  "9-12h": {
+   "all": {
+    "runs": 655,
+    "posts": 38602,
+    "runmean_pct": {
+     "reserve": 4.09632285136302,
+     "bank_peer": 1.3699186050343362,
+     "thanks": 10.31108971018172,
+     "ack": 1.0452949680503625
+    }
+   },
+   "borden": {
+    "runs": 101,
+    "posts": 18734,
+    "runmean_pct": {
+     "reserve": 21.38220453174587,
+     "bank_peer": 7.738266294527498,
+     "thanks": 8.540249143702413,
+     "ack": 4.822345848906187
+    }
+   }
+  }
+ }
+}

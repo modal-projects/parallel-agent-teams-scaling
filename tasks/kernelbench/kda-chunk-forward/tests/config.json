@@ -1,0 +1,8 @@
+{
+  "task": "kda-chunk-forward",
+  "problem": "02_kda_cutlass",
+  "mega": false,
+  "num_shapes": 4,
+  "check_timeout_s": 1800,
+  "benchmark_timeout_s": 1200
+}

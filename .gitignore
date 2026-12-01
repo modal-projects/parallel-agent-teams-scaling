@@ -1,0 +1,13 @@
+.env
+results/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.cache/
+runs/
+
+# The two MLS-Bench tasks: downloaded by tasks/mlsbench/fetch.py, never stored here (MLS-Bench has no license)
+tasks/mlsbench/ml-active-learning/
+tasks/mlsbench/mlsys-moe-load-balance/

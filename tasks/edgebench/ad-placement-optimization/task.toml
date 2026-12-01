@@ -1,0 +1,68 @@
+schema_version = "1.1"
+source = "https://github.com/ByteDance-Seed/EdgeBench"
+
+[task]
+name = "edgebench/ad-placement-optimization"
+authors = [{ name = "ByteDance Seed (EdgeBench)" }]
+keywords = ["edgebench", "combinatorial-optimization", "ahc", "heuristics", "cpp"]
+# The crossing artifact is the last-submitted archive, maintained by submit.py.
+# (Score of record comes from the judge's own history — see tests/evaluate.py.)
+artifact = "/app/last_submission.tar.gz"
+
+[metadata]
+difficulty = "hard"
+category = "combinatorial-optimization"
+tags = ["edgebench", "combinatorial-optimization", "ahc"]
+edgebench_task_id = "ad_placement_optimization"
+edgebench_work_image = "seededge/edgebench.work.ad_placement_optimization:49747cad3ebd"
+edgebench_judge_image = "seededge/edgebench.judge.ad_placement_optimization:56cbfc81cfa1"
+
+[verifier]
+# Final grade = drain queued evals (EDGEBENCH_DRAIN_TIMEOUT 3600) + worst case one full
+# fallback eval (600s) — headroom over both.
+timeout_sec = 7200
+
+[verifier.env]
+JUDGE_URL = "http://judge:8085"
+# Verbatim from the sforge task JSON (judge.eval_cmd / judge.eval_timeout): the judge image
+# ships /tmp/eval_ahc.sh (generates the hidden seed set with tools/bin/gen, compiles and runs
+# solution.cpp per case under the 5s limit, prints CASE lines + TOTAL_SCORE). The judge
+# Dockerfile snapshots /tmp -> /judge/tmp-pristine and judge_server re-seeds missing files at
+# boot, in case the sandbox runtime mounts a fresh /tmp over the image's.
+EDGEBENCH_EVAL_CMD = "cd /home/workspace/ad-placement && bash /tmp/eval_ahc.sh"
+EDGEBENCH_EVAL_TIMEOUT = "600"
+# Official leaderboard setting (experiment-codex.yaml: `{}` = defaults): cooldown 120.
+EDGEBENCH_COOLDOWN = "120"
+EDGEBENCH_WORKSPACE = "/home/workspace/ad-placement"
+# submit_paths = ["solution.cpp"]: a SINGLE FILE is the submission. No submit_exclude in the
+# task JSON.
+EDGEBENCH_SUBMIT_PATHS = "solution.cpp"
+EDGEBENCH_SUBMIT_EXCLUDE = ""
+# Judge JSON: parser score_sum (CASE lines + TOTAL_SCORE — no structured sentinels),
+# selection score_first (valid is ignored), maximize.
+EDGEBENCH_PARSER = "score_sum"
+EDGEBENCH_SELECTION = "score_first"
+EDGEBENCH_SCORE_DIRECTION = "maximize"
+# Judge JSON rescale piecewise_max: raw TOTAL_SCORE (sum over the hidden seed set, ~5e10
+# scale) -> 0-100 leaderboard points. baseline->0, rank30->20, rank1->80, super_anchor->100.
+EDGEBENCH_SCORE_RESCALE = "piecewise_max:0.0:47169682940.0:49702568341.0:50000000000.0"
+# Bound the final-grade drain: eval 600s, cooldown 120s — at most a few evals in flight.
+EDGEBENCH_DRAIN_TIMEOUT = "3600"
+# Gates the final grade's cooldown bypass (kind=final). Lives only in the judge sandbox env
+# + the final-grade exec env — never in the agent sandbox.
+EDGEBENCH_FINAL_KEY = "auto"   # drawn per load by agentteams.task.load_task
+
+[agent]
+timeout_sec = 43200            # official EdgeBench budget: 12h
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4                       # official work_cpu_limit (defaults)
+memory_mb = 16384              # official work_mem_limit
+storage_mb = 8192
+gpus = 0                       # CPU-only (5s/case C++ heuristic contest)
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set
+
+[verifier.resources]             # what the paper's runs used
+cpus = 4
+memory_mb = 8192

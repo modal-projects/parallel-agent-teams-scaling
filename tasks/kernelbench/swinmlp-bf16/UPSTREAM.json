@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/facebookresearch/kernel_bench_verified",
+  "commit": "3fdf6fec7372a4d0cb682635f00e7bdcbc55d50e",
+  "level": 3,
+  "problem_id": 29,
+  "files_sha256": {
+    "KernelBench/level3/29_SwinMLP.py": "d97e3a7607add0cc89289fd54af4e07360602ef6a3afcc59ef6e7bac933f313e",
+    "hidden_tests/level3/29_hidden.py": "87e417fc9c5e4952def4c4287904b927e57d46dfafd50a6762ae8fce9196dc59",
+    "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  }
+}

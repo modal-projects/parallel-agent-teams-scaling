@@ -1,0 +1,9 @@
+# Declarative agent-runtime env (read by load_task via _parse_main_environment).
+# JUDGE_URL is rewritten to the verifier's tunnel URL on Modal (trial.py).
+services:
+  main:
+    environment:
+      JUDGE_URL: "http://judge:8085"
+      EDGEBENCH_WORKSPACE: "/home/workspace/dabic_gravity_vinton"
+      EDGEBENCH_SUBMIT_PATHS: "outputs/"
+      EDGEBENCH_SUBMIT_EXCLUDE: "tests/,__pycache__/,*.pyc,*.npy,.ipynb_checkpoints/"

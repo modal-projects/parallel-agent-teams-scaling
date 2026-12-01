@@ -1,0 +1,9 @@
+# Declarative agent-runtime env (read by load_task via _parse_main_environment).
+# JUDGE_URL is rewritten to the verifier's tunnel URL on Modal (trial.py).
+services:
+  main:
+    environment:
+      JUDGE_URL: "http://judge:8085"
+      EDGEBENCH_WORKSPACE: "/home/workspace"
+      EDGEBENCH_SUBMIT_PATHS: "se-bmk-intern/carleson"
+      EDGEBENCH_SUBMIT_EXCLUDE: "se-bmk-intern/carleson/.lake"

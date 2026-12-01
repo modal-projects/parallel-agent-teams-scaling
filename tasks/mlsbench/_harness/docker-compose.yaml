@@ -1,0 +1,5 @@
+# Required by load_task (models.py reads the `main` service for volumes/env).
+# The workspace is baked into the agent image (harbor base + _scaffold COPY),
+# so `main` declares no volumes and no extra env.
+services:
+  main: {}

@@ -1,0 +1,21 @@
+# Orchestrated teams of 10 (1 orchestrator + 9 workers), Qwen3.8-27B.
+# See experiments/paper/README.md for which figure each spec feeds.
+name: qwen38_orchestrator10
+group: paper
+backend: modal
+tasks:
+  - edgebench/borden-source-inversion
+  - edgebench/dabic-gravity-inversion
+  - edgebench/graph-node-classification
+  - kernelbench/kda-chunk-forward
+agent:
+  cli: claude                        # Claude Code, pointed at the model server through the shim
+  model: Qwen/Qwen3.8-27B
+  base_url: ${QWEN_BASE_URL}         # your SGLang server (serving/qwen38_sglang.py)
+  websearch: false
+agent_timeout_s: 43200                # 12 h per agent
+team:
+  size: 10
+  channel: orchestrator
+repeat: 10                          # samples per task (agents, or teams)
+workers: 10                         # samples running at once

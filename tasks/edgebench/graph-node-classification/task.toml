@@ -1,0 +1,73 @@
+schema_version = "1.1"
+source = "https://github.com/ByteDance-Seed/EdgeBench"
+
+[task]
+name = "edgebench/graph-node-classification"
+authors = [{ name = "ByteDance Seed (EdgeBench)" }]
+keywords = ["edgebench", "scientific-ml", "graph", "node-classification", "gnn"]
+# The crossing artifact is the last-submitted archive (a tar of solution/solution.py),
+# maintained by submit.py. The real deliverable is that single file; the judge imports
+# it from the restored workspace and runs judge_eval.py against a hidden split. The score
+# of record comes from the judge's own history anyway.
+artifact = "/app/last_submission.tar.gz"
+
+[metadata]
+difficulty = "hard"
+category = "scientific-ml"
+tags = ["edgebench", "scientific-ml", "graph"]
+edgebench_task_id = "graph_node_classification"
+edgebench_work_image = "seededge/edgebench.work.graph_node_classification:4d2c1f502d14"
+edgebench_judge_image = "seededge/edgebench.judge.graph_node_classification:f2ddd52992ae"
+# Official leaderboard reference: see EdgeBench README (claude-opus / GPT-5.5 columns).
+
+[verifier]
+# Eval budget 1800s (the judge imports solution.py and trains/evaluates on a hidden split).
+# Final grade drains any in-flight evals (EDGEBENCH_DRAIN_TIMEOUT) then worst-case one full
+# fallback eval — leave headroom over drain + one eval.
+timeout_sec = 6000
+
+[verifier.env]
+JUDGE_URL = "http://judge:8085"
+# Verbatim from the sforge task JSON (judge.eval_cmd / judge.eval_timeout). judge_eval.py
+# lives in the judge workspace, imports the agent's solution/solution.py, evaluates on the
+# hidden split, and prints the structured_json block to stdout (parser = structured_json).
+# CUDA is disabled (CPU-only task).
+EDGEBENCH_EVAL_CMD = "cd /home/workspace/045_graph_node_classification && CUDA_VISIBLE_DEVICES= NVIDIA_VISIBLE_DEVICES=none python judge_eval.py"
+EDGEBENCH_EVAL_TIMEOUT = "1800"
+# Official leaderboard setting (experiment.yaml default): cooldown 120.
+EDGEBENCH_COOLDOWN = "120"
+EDGEBENCH_WORKSPACE = "/home/workspace/045_graph_node_classification"
+# submit_paths = ["solution/solution.py"]: a SINGLE FILE is the submission (not a dir).
+# submit.py + the judge server both handle a file submit path. submit_exclude verbatim.
+EDGEBENCH_SUBMIT_PATHS = "solution/solution.py"
+EDGEBENCH_SUBMIT_EXCLUDE = "tests/,**/__pycache__/**,**/*.pyc"
+# graph's judge JSON declares selection = valid_then_score (drop valid=false rows first,
+# then best score) + score_direction = maximize (like dabic; borden used score_first).
+EDGEBENCH_SELECTION = "valid_then_score"
+EDGEBENCH_SCORE_DIRECTION = "maximize"
+# The judge JSON declares a linear rescale (raw 0-1 metric -> 0-100 leaderboard points):
+# points = clip(100 * (raw - lower) / (upper - lower)). Applied in the judge server so the
+# stored score-of-record + dashboard trajectory + final reward are all on the 0-100 axis
+# (matching borden/dabic, whose evaluators already emit 0-100). Empty = identity.
+EDGEBENCH_SCORE_RESCALE = "linear:0:1"
+# Bound the final-grade drain: eval 1800s, cooldown 120s, so at most a couple evals are in
+# flight at agent stop.
+EDGEBENCH_DRAIN_TIMEOUT = "3600"
+# Gates the final grade's cooldown bypass (kind=final). Lives only in the judge sandbox env
+# + the final-grade exec env — never in the agent sandbox.
+EDGEBENCH_FINAL_KEY = "auto"   # drawn per load by agentteams.task.load_task
+
+[agent]
+timeout_sec = 43200            # official EdgeBench budget: 12h
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4                       # official work_cpu_limit (defaults)
+memory_mb = 16384              # official work_mem_limit
+storage_mb = 8192
+gpus = 0                       # CPU-only (eval disables CUDA)
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set
+
+[verifier.resources]             # what the paper's runs used
+cpus = 4
+memory_mb = 16384

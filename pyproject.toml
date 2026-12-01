@@ -1,0 +1,54 @@
+[project]
+name = "agentteams"
+version = "0.1.0"
+description = "Run parallel agents and agent teams on open-ended research tasks, and grade what they produce."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Junlin Wang" },
+    { name = "Haozhe Chen" },
+    { name = "Ang Li" },
+    { name = "Rahul Chalamala" },
+    { name = "Zhuang Liu" },
+]
+dependencies = [
+    "pyyaml>=6",
+    "python-dotenv>=1",
+]
+
+[project.optional-dependencies]
+# The Modal backend, results Volume, channel service and detached runner.
+modal = ["modal>=1.4.3"]
+# Run the channel service yourself (services/channel_server.py) instead of on Modal.
+channels = ["fastapi[standard]~=0.115"]
+dev = ["pytest>=8", "ruff>=0.8", "fastapi[standard]~=0.115", "httpx>=0.27", "numpy", "scipy"]   # numpy/scipy: the TopOpt grader tests
+
+[project.scripts]
+agentteams = "agentteams.cli:main"
+
+[project.urls]
+Repository = "https://github.com/modal-projects/parallel-agent-teams-scaling"
+Paper = "https://arxiv.org/abs/2611.09798"
+"Run data" = "https://huggingface.co/datasets/junlinw/autoresearch-solo-vs-forum"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentteams"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["tasks"]      # task folders hold benchmark code, kept as their authors wrote it
+
+[tool.ruff.lint]
+# Errors only (undefined names, unused imports and variables, syntax errors) plus import order.
+# No style rules: the code is not auto-formatted.
+select = ["F", "E9", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["agentteams"]

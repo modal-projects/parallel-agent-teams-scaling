@@ -1,0 +1,38 @@
+/* The console's design tokens. The page reads every colour, type size and radius from here.
+   Rule of the palette: a grey scale for everything. The accent (the navy of the logo) is only for what is
+   running now and for the line that carries a score. */
+:root {
+  --body: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;   /* numbers, ids, run names */
+  --t-label: 11px; --t-small: 12px; --t-body: 13px; --t-head: 15px; --t-title: 24px; --t-big: 42px;
+  --r-s: 7px; --r-m: 11px; --r-l: 14px;
+  --dur: 120ms;
+}
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --paper: #F0F0EE;    /* page ground */
+  --surface: #FFFFFF;  /* cards, the drawer */
+  --ink: #17181B;      /* text, the leader's bar, curves */
+  --ink-2: #5A5D63;    /* secondary text */
+  --ink-3: #9A9CA2;    /* labels */
+  --rule: #E2E3E5;     /* card borders, grid lines */
+  --hatch: #C4C6CA;    /* empty bars, underlines */
+  --accent: #29499E;   /* live status, an agent's best line, the area under a team's curve */
+  --accent-soft: #E3E8F6;
+  --on-ink: #FFFFFF;
+  --shadow: 0 1px 0 rgb(23 24 27 / .05), 0 8px 24px rgb(23 24 27 / .06);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #111214; --surface: #1C1D20; --ink: #EDEDED; --ink-2: #A6A8AC; --ink-3: #6E7075; --rule: #2A2B2F; --hatch: #46484D;
+    --accent: #7D9BF0; --accent-soft: #1E2542; --on-ink: #111214;
+    --shadow: 0 1px 0 rgb(0 0 0 / .3), 0 10px 28px rgb(0 0 0 / .4);
+  }
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #111214; --surface: #1C1D20; --ink: #EDEDED; --ink-2: #A6A8AC; --ink-3: #6E7075; --rule: #2A2B2F; --hatch: #46484D;
+  --accent: #7D9BF0; --accent-soft: #1E2542; --on-ink: #111214;
+  --shadow: 0 1px 0 rgb(0 0 0 / .3), 0 10px 28px rgb(0 0 0 / .4);
+}

@@ -1,0 +1,13 @@
+# The cheapest end-to-end check: one agent, at most 20 minutes, on TopOpt (CPU-only grader), on local Docker.
+# Needs Docker and ANTHROPIC_API_KEY (in .env or the shell). It costs the agent's model tokens only.
+#   agentteams run experiments/smoke.yaml
+# To check your own model server instead, replace the agent block with:
+#   agent: {cli: claude, model: Qwen/Qwen3.8-27B, base_url: "${QWEN_BASE_URL}", websearch: false}
+name: smoke
+backend: docker
+tasks: [topopt/multiscale-cantilever]
+agent:
+  cli: claude
+  model: claude-sonnet-5-5
+  websearch: false
+agent_timeout_s: 1200

@@ -1,0 +1,23 @@
+
+# ---- harness additions (below is ours, above is the verbatim MLS-Bench rendering) ----
+# Pin by digest: `latest` moves, campaigns must not (docker hub bohanlyu2022, 2026-08-20).
+# node for the codex/claude CLI install (the per-turn env prefix hard-sources
+# /root/.nvm/nvm.sh) — mirrors the edgebench task Dockerfiles.
+USER root
+# The mlsbench-harbor bases ship WITHOUT curl (unlike the seededge edgebench images this
+# layer was copied from) — the nvm install died on its first command in every 2026-08-23/24
+# smoke ("curl: not found", Modal image build failure).
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+ENV NVM_DIR="/root/.nvm"
+RUN curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash && \
+    . "$NVM_DIR/nvm.sh" && \
+    nvm install 22 && nvm alias default 22 && \
+    ln -sf "$(which node)" /usr/local/bin/node && \
+    ln -sf "$(which npm)" /usr/local/bin/npm
+
+ENV CLAUDE_CODE_MAX_OUTPUT_TOKENS=128000
+
+# The harness assumes /app exists (sandbox keepalive workdir + instruction.md drop point).
+RUN mkdir -p /app
+WORKDIR /app

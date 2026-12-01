@@ -1,0 +1,55 @@
+schema_version = "1.1"
+source = "https://github.com/ByteDance-Seed/EdgeBench"
+
+[task]
+name = "edgebench/dabic-gravity-inversion"
+authors = [{ name = "ByteDance Seed (EdgeBench)" }]
+keywords = ["edgebench", "scientific-ml", "geophysics", "inversion", "simpeg"]
+# The crossing artifact is the last-submitted archive, maintained by submit.py.
+# (The real deliverable is the outputs/ DIRECTORY, which Modal's file-only
+# cp can't cross; the tarball stands in for it, and the score of record comes
+# from the judge's own history anyway — see tests/evaluate.py.)
+artifact = "/app/last_submission.tar.gz"
+
+[metadata]
+difficulty = "hard"
+category = "scientific-ml"
+tags = ["edgebench", "scientific-ml", "geophysics"]
+edgebench_task_id = "dabic_gravity_inversion"
+edgebench_work_image = "seededge/edgebench.work.dabic_gravity_inversion:85db0aba8a5f"
+edgebench_judge_image = "seededge/edgebench.judge.dabic_gravity_inversion:517eb738b87b"
+# Official leaderboard reference (README, GPT-5.5 @2h..12h): 15.9/16.2/16.7/17.0/17.2/17.3
+
+[verifier]
+# Final grade = read judge history (fast) + worst-case one full fallback eval
+# (EDGEBENCH_EVAL_TIMEOUT 21600s) — leave headroom over that.
+timeout_sec = 22500
+
+[verifier.env]
+JUDGE_URL = "http://judge:8085"
+# Verbatim from the sforge task JSON (judge.eval_cmd / judge.eval_timeout).
+EDGEBENCH_EVAL_CMD = "cd /home/workspace/dabic_gravity_vinton && PYTHONPATH=/opt/evaluator python /opt/evaluator/eval_dabic_v2.py /home/workspace/dabic_gravity_vinton/outputs/"
+EDGEBENCH_EVAL_TIMEOUT = "21600"
+# Official leaderboard setting for this task (experiment-codex.yaml): long eval -> throttle.
+EDGEBENCH_COOLDOWN = "2160"
+EDGEBENCH_WORKSPACE = "/home/workspace/dabic_gravity_vinton"
+EDGEBENCH_SUBMIT_PATHS = "outputs/"
+EDGEBENCH_SUBMIT_EXCLUDE = "tests/,__pycache__/,*.pyc,*.npy,.ipynb_checkpoints/"
+# Gates the final grade's cooldown bypass (kind=final). Lives only in the judge
+# sandbox env + the final-grade exec env — never in the agent sandbox.
+EDGEBENCH_FINAL_KEY = "auto"   # drawn per load by agentteams.task.load_task
+
+[agent]
+timeout_sec = 43200            # official EdgeBench budget: 12h
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4                       # official work_cpu_limit
+memory_mb = 16384              # official work_mem_limit
+storage_mb = 8192
+gpus = 0
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set
+
+[verifier.resources]             # what the paper's runs used
+cpus = 4
+memory_mb = 8192

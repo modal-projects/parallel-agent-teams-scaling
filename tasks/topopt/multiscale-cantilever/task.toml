@@ -1,0 +1,38 @@
+schema_version = "1.1"
+source = "https://doi.org/10.1007/s00366-025-02156-6"
+
+[task]
+name = "topopt/multiscale-cantilever"
+# The crossing artifact is the best VALID design so far, kept by submit.py (kernelbench's promote
+# seam): the final grade re-runs the same FEM on exactly this file.
+artifact = "/app/best/design.txt"
+authors = [{ name = "Task port of Chen, Liu, Wang & Kara, 'Multi-scale topology optimization using neural networks', Eng. with Computers 41 (2025)" }]
+keywords = ["topology-optimization", "multi-scale", "structural-mechanics", "fem", "inverse-homogenization"]
+
+[metadata]
+difficulty = "hard"
+category = "structural-optimization"
+protocol = "topopt-multiscale-v1"
+paper_doi = "10.1007/s00366-025-02156-6"
+paper_arxiv = "2404.08708"
+paper_code = "https://github.com/HongRayChen/MSNN"
+difficulty_explanation = "Compliance minimisation of a 320x160 cantilever under a 30% global and 60% per-cell volume cap; the as-built rules (threshold, 2x2 opening, 4-connectivity anchoring) make the score the compliance of a manufacturable binary design. Open-ended: no known optimum, 1.0 = uniform lattice."
+
+[agent]
+timeout_sec = 43200            # 12 h, the budget every task in this repo shares
+
+[verifier]
+# One FEM solve (~1-3 s on 4 cpus) per grade; generous headroom for a slow sandbox.
+timeout_sec = 900
+
+[verifier.resources]
+cpus = 4
+memory_mb = 8192
+
+[environment]
+build_timeout_sec = 1800
+cpus = 4
+memory_mb = 16384
+storage_mb = 20480
+gpus = 0
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set

@@ -1,0 +1,73 @@
+schema_version = "1.1"
+source = "https://github.com/ByteDance-Seed/EdgeBench"
+
+[task]
+name = "edgebench/carleson-formalization"
+authors = [{ name = "ByteDance Seed (EdgeBench)" }]
+keywords = ["edgebench", "lean4", "formalization", "theorem-proving", "mathlib"]
+# The crossing artifact is the last-submitted archive, maintained by submit.py.
+# (Score of record comes from the judge's own history — see tests/evaluate.py.)
+artifact = "/app/last_submission.tar.gz"
+
+[metadata]
+difficulty = "hard"
+category = "formal-math"
+tags = ["edgebench", "formal-math", "lean4"]
+edgebench_task_id = "carleson_formalization"
+edgebench_work_image = "seededge/edgebench.work.carleson_formalization:cde1812224f4"
+edgebench_judge_image = "seededge/edgebench.judge.carleson_formalization:77d26108339f"
+
+[verifier]
+# Final grade = drain queued evals (EDGEBENCH_DRAIN_TIMEOUT 5400) + worst case one full
+# fallback eval (2400s lake build + axiom check) + the per-eval restore/copy of the lean
+# repo — generous headroom over all three.
+timeout_sec = 12600
+
+[verifier.env]
+JUDGE_URL = "http://judge:8085"
+# Verbatim from the sforge task JSON (judge.eval_cmd / judge.eval_timeout): copy the judge's
+# pristine .lake build cache + manifest into the submitted repo, `lake build` (no score at
+# all if the build fails), then eval_lean.py diffs solved sorries vs the baseline repo with
+# transitive axiom checking (ListDeclAxiom.lean).
+EDGEBENCH_EVAL_CMD = "cd /home/workspace/se-bmk-intern/carleson && cp -r /home/workspace/judge/se-bmk-intern/carleson/.lake . && cp /home/workspace/judge/se-bmk-intern/carleson/lake-manifest.json . && lake build && cp /home/workspace/judge/se-bmk-intern/carleson/ListDeclAxiom.lean . && cd /home/workspace/judge/se-bmk-intern && python3 eval_lean.py --baseline-repo /home/workspace/judge/se-bmk-intern/carleson --current-repo /home/workspace/se-bmk-intern/carleson"
+EDGEBENCH_EVAL_TIMEOUT = "2400"
+# Official leaderboard setting (experiment-codex.yaml lean_task anchor overrides only
+# cpu/mem): cooldown 120.
+EDGEBENCH_COOLDOWN = "120"
+# The task's cwd is the workspace ROOT (submission paths are se-bmk-intern/carleson/...).
+EDGEBENCH_WORKSPACE = "/home/workspace"
+# submit_paths / submit_exclude verbatim from the task JSON: the whole repo minus its .lake
+# build dir (the judge supplies its own pristine cache at eval time).
+EDGEBENCH_SUBMIT_PATHS = "se-bmk-intern/carleson"
+EDGEBENCH_SUBMIT_EXCLUDE = "se-bmk-intern/carleson/.lake"
+# Restore/chown only the submission subtree per eval. /home/workspace/judge (the baseline
+# repo + its multi-GB .lake) is read-only input to evals: snapshotting it would double disk
+# and add minutes of copying per eval. It stays root-owned; the demoted eval user reads it.
+EDGEBENCH_RESTORE_PATHS = "se-bmk-intern"
+# The task JSON declares NO selection -> sforge default pass_rate_first (higher pass_rate
+# wins; at 100%, compare score). parser structured_json (default), rescale linear 0-1 ->
+# 0-100 leaderboard points (raw = fraction-of-sorries metric from eval_lean.py).
+EDGEBENCH_SELECTION = "pass_rate_first"
+EDGEBENCH_SCORE_DIRECTION = "maximize"
+EDGEBENCH_SCORE_RESCALE = "linear:0.0:1.0"
+# Bound the final-grade drain: evals are long (up to 2400s) and serialized, so a couple can
+# legitimately be queued at agent stop.
+EDGEBENCH_DRAIN_TIMEOUT = "5400"
+# Gates the final grade's cooldown bypass (kind=final). Lives only in the judge sandbox env
+# + the final-grade exec env — never in the agent sandbox.
+EDGEBENCH_FINAL_KEY = "auto"   # drawn per load by agentteams.task.load_task
+
+[agent]
+timeout_sec = 43200            # official EdgeBench budget: 12h
+
+[environment]
+build_timeout_sec = 3600       # 3.4GB compressed work image (mathlib + .lake cache)
+cpus = 8                       # official lean_task override (work_cpu_limit 8)
+memory_mb = 16384              # official lean_task work_mem_limit 16g
+storage_mb = 24576             # lake build writes into the workspace .lake (mathlib-sized)
+gpus = 0
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set
+
+[verifier.resources]             # what the paper's runs used
+cpus = 8
+memory_mb = 16384

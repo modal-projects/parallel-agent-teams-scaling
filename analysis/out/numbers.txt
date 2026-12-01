@@ -1,0 +1,362 @@
+n_tasks                                                 11
+k10.dabic.bo10                                          20.9336
+k10.dabic.one                                           22.266677
+k10.dabic.bo50                                          28.666425
+k10.dabic.t5                                            30.508005
+k10.dabic.bo100                                         33.073248
+k10.dabic.t10                                           34.560914
+k10.borden.bo10                                         79.79262
+k10.borden.one                                          76.5468
+k10.borden.bo50                                         87.8237
+k10.borden.t5                                           98.221163
+k10.borden.bo100                                        89.293
+k10.borden.t10                                          109.0
+k10.graph.bo10                                          68.980389
+k10.graph.one                                           78.987044
+k10.graph.bo50                                          76.721702
+k10.graph.t5                                            90.040629
+k10.graph.bo100                                         81.477362
+k10.graph.t10                                           95.050903
+k10.adplace.bo10                                        74.568772
+k10.adplace.one                                         74.295068
+k10.adplace.bo50                                        76.620174
+k10.adplace.t5                                          76.701783
+k10.adplace.bo100                                       77.301759
+k10.adplace.t10                                         77.813604
+k10.carleson.bo10                                       12.216838
+k10.carleson.one                                        23.215712
+k10.carleson.bo50                                       17.689025
+k10.carleson.t5                                         45.804536
+k10.carleson.bo100                                      19.041278
+k10.carleson.t10                                        54.793609
+k10.moe.bo10                                            0.716365
+k10.moe.one                                             0.643446
+k10.moe.bo50                                            0.745268
+k10.moe.t5                                              0.798665
+k10.moe.bo100                                           0.751226
+k10.moe.t10                                             0.822423
+k10.actlearn.bo10                                       0.521385
+k10.actlearn.one                                        0.529027
+k10.actlearn.bo50                                       0.543114
+k10.actlearn.t5                                         0.545858
+k10.actlearn.bo100                                      0.558723
+k10.actlearn.t10                                        0.549329
+k10.kda.bo10                                            11.207031
+k10.kda.one                                             13.120356
+k10.kda.bo50                                            11.771892
+k10.kda.t5                                              15.252161
+k10.kda.bo100                                           11.83249
+k10.kda.t10                                             16.543136
+k10.mega.bo10                                           1.77038
+k10.mega.one                                            1.335797
+k10.mega.bo50                                           2.123235
+k10.mega.t5                                             2.039123
+k10.mega.bo100                                          2.358692
+k10.mega.t10                                            2.163764
+k10.swinmlp.bo10                                        5.651153
+k10.swinmlp.one                                         6.735577
+k10.swinmlp.bo50                                        6.200037
+k10.swinmlp.t5                                          8.076619
+k10.swinmlp.bo100                                       6.289473
+k10.swinmlp.t10                                         8.325209
+k10.topopt.bo10                                         11.0514
+k10.topopt.one                                          11.600095
+k10.topopt.bo50                                         11.438532
+k10.topopt.t5                                           11.69164
+k10.topopt.bo100                                        11.504056
+k10.topopt.t10                                          11.698724
+wins.one_team_vs_bo10                                   7
+wins.5teams_vs_bo50                                     10
+wins.10teams_vs_bo100                                   9
+losers.10teams_vs_bo100                                 ['actlearn', 'mega']
+losers.one_team_vs_bo10                                 ['borden', 'adplace', 'moe', 'mega']
+saturation.bo20_share_min                               59.672125
+saturation.bo20_share_max                               93.786324
+saturation.bo50_share_min                               81.238427
+saturation.bo50_share_max                               98.651504
+gains.mean_team_advantage_pct_at_10                     10.403303
+gains.mean_team_advantage_pct_at_100                    27.732203
+gains.normalized_ratio_pct_at_100                       32.10303
+gains.per_agent_pct_10_to_20.agents                     0.609819
+gains.per_agent_pct_10_to_20.teams                      1.288923
+one_big_team.gain_of_teams_min_pct                      7.522271
+one_big_team.gain_of_teams_max_pct                      30.286151
+one_big_team.teams_win                                  4
+one_big_team.drops_64_to_100                            4
+one_big_team.below_bo100                                2
+sweep.dabic.k1                                          33.073248
+sweep.dabic.k5                                          31.871749
+sweep.dabic.k10                                         34.560914
+sweep.dabic.k50                                         33.210389
+sweep.dabic.k100                                        27.512113
+sweep.dabic.best_k                                      10
+sweep.borden.k1                                         89.293
+sweep.borden.k5                                         109.0
+sweep.borden.k10                                        109.0
+sweep.borden.k50                                        94.089
+sweep.borden.k100                                       83.662
+sweep.borden.best_k                                     5
+sweep.graph.k1                                          81.477362
+sweep.graph.k5                                          77.601729
+sweep.graph.k10                                         95.050903
+sweep.graph.k50                                         100.0
+sweep.graph.k100                                        88.40113
+sweep.graph.best_k                                      50
+sweep.kda.k1                                            11.83249
+sweep.kda.k5                                            13.913087
+sweep.kda.k10                                           16.543136
+sweep.kda.k50                                           14.476717
+sweep.kda.k100                                          15.247947
+sweep.kda.best_k                                        10
+cost.tasks_with_5_gpt_runs                              8
+cost.gpt_usd_per_agent.dabic                            161.245275
+cost.gpu.dabic.x1                                       [23.1966, 'teams of 8 x1', 17.4327]
+cost.gpu.dabic.x5                                       [32.5361, 'teams of 6 x7', 19.6621]
+cost.gpt_usd_per_agent.borden                           134.576515
+cost.gpu.borden.x1                                      [76.6144, 'teams of 2 x3', 85.2306]
+cost.gpu.borden.x5                                      [99.4019, 'teams of 8 x4', 104.9145]
+cost.gpt_usd_per_agent.graph                            117.454672
+cost.gpu.graph.x1                                       [70.3011, 'teams of 6 x1', 82.9681]
+cost.gpu.graph.x5                                       [86.9357, 'teams of 10 x3', 84.5497]
+cost.gpt_usd_per_agent.adplace                          110.98003
+cost.gpu.adplace.x1                                     [74.5471, 'teams of 6 x1', 77.9014]
+cost.gpu.adplace.x5                                     [76.8811, 'teams of 9 x3', 79.266]
+cost.gpt_usd_per_agent.carleson                         293.401651
+cost.gpu.carleson.x1                                    [85.6066, 'teams of 2 x8', 45.0133]
+cost.gpu.carleson.x5                                    [99.5672, 'teams of 3 x10+', 47.8695]
+cost.gpt_usd_per_agent.moe                              85.509743
+cost.gpu.moe.x1                                         [0.706, 'teams of 4 x1', 0.6159]
+cost.gpu.moe.x5                                         [0.7678, 'teams of 7 x3', 0.7821]
+cost.gpt_usd_per_agent.actlearn                         78.953533
+cost.gpu.actlearn.x1                                    [0.5196, 'teams of 4 x1', 0.4782]
+cost.gpu.actlearn.x5                                    [0.5583, 'teams of 7 x3', 0.5062]
+cost.gpt_usd_per_agent.kda                              188.623346
+cost.gpu.kda.x1                                         [11.0525, 'agents x8', 11.2632]
+cost.gpu.kda.x5                                         [14.9524, 'teams of 10 x4', 20.1759]
+cost.gpu.qwen_wins_at_1x                                4
+cost.gpu.qwen_wins_at_5x                                4
+cost.tokens.dabic.x1                                    [23.822, 'agents x21', 17.4327]
+cost.tokens.dabic.x5                                    [33.0732, 'agents x100+', 19.6621]
+cost.tokens.borden.x1                                   [90.1361, 'teams of 8 x2', 85.2306]
+cost.tokens.borden.x5                                   [109.0, 'teams of 5 x20+', 104.9145]
+cost.tokens.graph.x1                                    [78.987, 'teams of 10 x1', 82.9681]
+cost.tokens.graph.x5                                    [100.0, 'teams of 50 x1', 84.5497]
+cost.tokens.adplace.x1                                  [75.1749, 'teams of 5 x2', 77.9014]
+cost.tokens.adplace.x5                                  [77.2305, 'teams of 9 x4', 79.266]
+cost.tokens.carleson.x1                                 [92.5732, 'teams of 2 x9', 45.0133]
+cost.tokens.carleson.x5                                 [99.5672, 'teams of 3 x10+', 47.8695]
+cost.tokens.moe.x1                                      [0.7326, 'teams of 3 x3', 0.6159]
+cost.tokens.moe.x5                                      [0.7867, 'teams of 7 x5', 0.7821]
+cost.tokens.actlearn.x1                                 [0.5427, 'teams of 3 x4', 0.4782]
+cost.tokens.actlearn.x5                                 [0.5659, 'teams of 7 x7', 0.5062]
+cost.tokens.kda.x1                                      [13.1204, 'teams of 10 x1', 11.2632]
+cost.tokens.kda.x5                                      [15.5267, 'teams of 10 x6', 20.1759]
+cost.tokens.qwen_wins_at_1x                             6
+cost.tokens.qwen_wins_at_5x                             6
+cost.carleson.teams_of_ten_at_5x_gpt                    8
+cost.carleson.best_of_those_teams_5x                    52.003995
+cost.carleson.gpt_best_of_5                             47.869507
+cost.dabic.teams_of_ten_at_5x_gpt                       4
+cost.dabic.best_of_those_teams_5x                       28.998459
+cost.dabic.gpt_best_of_5                                19.662148
+cost.graph.teams_of_ten_at_5x_gpt                       3
+cost.graph.best_of_those_teams_5x                       86.935668
+cost.graph.gpt_best_of_5                                84.549652
+cost.graph.teams_of_ten_at_1x_gpt                       0
+cost.graph.best_of_those_teams_1x                       None
+cost.graph.gpt_best_of_1                                82.968054
+cost.kda.gpt_max                                        20.175903
+cost.team_of_ten_gpu_usd                                181.6
+cost.qwen_tokens_mean_usd_per_agent                     {'dabic': 7.442941435841837, 'borden': 5.837472293625, 'graph': 5.847807448341837, 'adplace': 8.82891948575, 'carleson': 51.489876684875, 'moe': 10.458316098375, 'actlearn': 4.187653650252525, 'kda': 12.688283062875, 'mega': 15.65080087757732, 'swinmlp': 12.83547408466981}
+cost.qwen_tokens_mean_usd_per_agent_min                 4.187654
+cost.qwen_tokens_mean_usd_per_agent_max                 51.489877
+cost.member_usd_over_agent                              {'dabic': 2.0190696825025163, 'borden': 1.6093128227365414, 'graph': 1.638665304804094, 'adplace': 1.3560292760001287, 'carleson': 1.082942502598856, 'moe': 1.2773672786530825, 'actlearn': 2.304760926931718, 'kda': 1.2059740216082249, 'mega': 1.0317798685232311, 'swinmlp': 1.0255294644392265}
+cost.member_usd_over_agent_min                          1.025529
+cost.member_usd_over_agent_max                          2.304761
+normal.dabic.solo_mean                                  9.584693
+normal.dabic.solo_std                                   8.569393
+normal.dabic.solo_w                                     0.793017
+normal.dabic.team_mean                                  22.266677
+normal.dabic.team_std                                   5.387191
+normal.dabic.team_w                                     0.726772
+normal.dabic.pred_gain                                  -1.663862
+normal.dabic.meas_gain                                  4.498097
+normal.dabic.dmu_sigma                                  1.479916
+normal.borden.solo_mean                                 50.04852
+normal.borden.solo_std                                  17.769365
+normal.borden.solo_w                                    0.941669
+normal.borden.team_mean                                 76.5468
+normal.borden.team_std                                  19.540033
+normal.borden.team_w                                    0.928545
+normal.borden.pred_gain                                 12.691693
+normal.borden.meas_gain                                 22.070039
+normal.borden.dmu_sigma                                 1.491234
+normal.graph.solo_mean                                  53.338018
+normal.graph.solo_std                                   9.123127
+normal.graph.solo_w                                     0.96907
+normal.graph.team_mean                                  78.987044
+normal.graph.team_std                                   8.517829
+normal.graph.team_w                                     0.963004
+normal.graph.pred_gain                                  20.834142
+normal.graph.meas_gain                                  16.659278
+normal.graph.dmu_sigma                                  2.811429
+normal.adplace.solo_mean                                64.506087
+normal.adplace.solo_std                                 13.209686
+normal.adplace.solo_w                                   0.693525
+normal.adplace.team_mean                                74.295068
+normal.adplace.team_std                                 1.752243
+normal.adplace.team_w                                   0.987431
+normal.adplace.pred_gain                                -21.140168
+normal.adplace.meas_gain                                0.662139
+normal.adplace.dmu_sigma                                0.741046
+normal.carleson.solo_mean                               3.498003
+normal.carleson.solo_std                                4.459695
+normal.carleson.solo_w                                  0.780584
+normal.carleson.team_mean                               23.215712
+normal.carleson.team_std                                15.703454
+normal.carleson.team_w                                  0.92795
+normal.carleson.pred_gain                               222.723978
+normal.carleson.meas_gain                               187.762238
+normal.carleson.dmu_sigma                               4.421314
+normal.moe.solo_mean                                    0.58589
+normal.moe.solo_std                                     0.144209
+normal.moe.solo_w                                       0.780402
+normal.moe.team_mean                                    0.643446
+normal.moe.team_std                                     0.22201
+normal.moe.team_w                                       0.598023
+normal.moe.pred_gain                                    3.963715
+normal.moe.meas_gain                                    9.477476
+normal.moe.dmu_sigma                                    0.399115
+normal.actlearn.solo_mean                               0.450604
+normal.actlearn.solo_std                                0.082595
+normal.actlearn.solo_w                                  0.698864
+normal.actlearn.team_mean                               0.529027
+normal.actlearn.team_std                                0.013665
+normal.actlearn.team_w                                  0.92573
+normal.actlearn.pred_gain                               -16.369392
+normal.actlearn.meas_gain                               -1.681442
+normal.actlearn.dmu_sigma                               0.949488
+normal.kda.solo_mean                                    7.338769
+normal.kda.solo_std                                     3.221382
+normal.kda.solo_w                                       0.935442
+normal.kda.team_mean                                    13.120356
+normal.kda.team_std                                     1.610063
+normal.kda.team_w                                       0.957488
+normal.kda.pred_gain                                    1.175087
+normal.kda.meas_gain                                    39.811113
+normal.kda.dmu_sigma                                    1.794754
+normal.mega.solo_mean                                   0.75156
+normal.mega.solo_std                                    0.71096
+normal.mega.solo_w                                      0.838486
+normal.mega.team_mean                                   1.335797
+normal.mega.team_std                                    0.64688
+normal.mega.team_w                                      0.918619
+normal.mega.pred_gain                                   -8.01676
+normal.mega.meas_gain                                   -8.264224
+normal.mega.dmu_sigma                                   0.821758
+normal.swinmlp.solo_mean                                3.719965
+normal.swinmlp.solo_std                                 1.348137
+normal.swinmlp.solo_w                                   0.981692
+normal.swinmlp.team_mean                                6.735577
+normal.swinmlp.team_std                                 1.017763
+normal.swinmlp.team_w                                   0.955688
+normal.swinmlp.pred_gain                                16.915829
+normal.swinmlp.meas_gain                                32.367355
+normal.swinmlp.dmu_sigma                                2.236873
+normal.topopt.solo_mean                                 8.04833
+normal.topopt.solo_std                                  2.227904
+normal.topopt.solo_w                                    0.899287
+normal.topopt.team_mean                                 11.600095
+normal.topopt.team_std                                  0.119343
+normal.topopt.team_w                                    0.772509
+normal.topopt.pred_gain                                 -13.577364
+normal.topopt.meas_gain                                 1.692168
+normal.topopt.dmu_sigma                                 1.594218
+normal.dmu_sigma_min                                    0.399115
+normal.dmu_sigma_max                                    4.421314
+normal.sign_agree                                       8
+normal.pred_above_best_agent                            8
+normal.graph.required_gain_sigma_at_100                 1.070934
+normal.required_gain_cost10.B20                         1.303285
+normal.required_gain_cost10.B50                         1.086109
+normal.required_gain_cost10.B100                        0.968841
+normal.required_gain_cost10.B200                        0.878567
+normal.required_gain_cost10.B1000                       0.733842
+normal.a_N                                              {2: 0.564189583547757, 10: 1.5387527308351754, 20: 1.8674750597983227, 100: 2.5075936364416855, 200: 2.7460424474511527}
+duration.n_agents                                       100
+duration.n_teams                                        10
+duration.agent_6h_mean                                  52.584926
+duration.agent_12h_mean                                 53.287897
+duration.team2_6h_mean                                  57.434309
+duration.team2_minus_agent6h                            4.849383
+duration.required_gain_for_double_cost                  2.945457
+duration.better_of_two_6h_agents                        57.668457
+duration.at_120.team2                                   75.466347
+duration.at_120.agent_6h                                71.408973
+duration.at_120.agent_12h                               68.977375
+duration.sd.team2                                       8.063133
+duration.sd.agent_6h                                    8.96032
+duration.fit_at_120.team2                               69.841477
+duration.fit_at_120.agent_6h                            69.3181
+duration.teams_lead_from_agent_hours                    60
+duration.12h_beat_6h_at_any_budget                      False
+inside.graph.one_team_mean                              78.987044
+inside.graph.bo10                                       68.980389
+orch.borden.best_of_10                                  68.41
+orch.borden.flat_mean                                   76.5468
+orch.borden.below_flat_and_agents_everywhere            True
+orch.graph.best_of_10                                   74.366048
+orch.graph.flat_mean                                    78.987044
+orch.graph.below_flat_and_agents_everywhere             True
+orch.kda.best_of_10                                     11.167182
+orch.kda.flat_mean                                      13.120356
+orch.kda.below_flat_and_agents_everywhere               True
+bestofk.tasks                                           ['dabic', 'borden', 'graph', 'adplace', 'carleson', 'moe', 'actlearn']
+bestofk.wins                                            41
+bestofk.cells                                           57
+bestofk.kda.team10_mean                                 13.120356
+bestofk.kda.bo100                                       11.83249
+bestofk.kda.teams_above_bo100                           8
+bestofk.kda.n_teams                                     10
+bestofk.carleson.t5                                     45.804536
+deepseek.borden.gap_pct_at_10                           9.028469
+deepseek.borden.gap_pct_at_largest_budget               16.699857
+deepseek.borden.teams_ahead_everywhere                  True
+deepseek.borden.agents_ahead_everywhere                 False
+deepseek.borden.max_abs_diff                            16.211179
+deepseek.graph.gap_pct_at_10                            0.759418
+deepseek.graph.gap_pct_at_largest_budget                -0.943602
+deepseek.graph.teams_ahead_everywhere                   False
+deepseek.graph.agents_ahead_everywhere                  False
+deepseek.graph.max_abs_diff                             0.798542
+deepseek.carleson.gap_pct_at_10                         -1.451089
+deepseek.carleson.gap_pct_at_largest_budget             -0.424525
+deepseek.carleson.teams_ahead_everywhere                False
+deepseek.carleson.agents_ahead_everywhere               True
+deepseek.carleson.max_abs_diff                          1.35065
+deepseek.moe.gap_pct_at_10                              -1.349531
+deepseek.moe.gap_pct_at_largest_budget                  0.829526
+deepseek.moe.teams_ahead_everywhere                     False
+deepseek.moe.agents_ahead_everywhere                    False
+deepseek.moe.max_abs_diff                               0.010437
+deepseek.kda.gap_pct_at_10                              16.996307
+deepseek.kda.gap_pct_at_largest_budget                  33.231039
+deepseek.kda.teams_ahead_everywhere                     True
+deepseek.kda.agents_ahead_everywhere                    False
+deepseek.kda.max_abs_diff                               8.142397
+deepseek.swinmlp.gap_pct_at_10                          11.339341
+deepseek.swinmlp.gap_pct_at_largest_budget              1.632002
+deepseek.swinmlp.teams_ahead_everywhere                 True
+deepseek.swinmlp.agents_ahead_everywhere                False
+deepseek.swinmlp.max_abs_diff                           0.964227
+deepseek.topopt.gap_pct_at_10                           0.400902
+deepseek.topopt.gap_pct_at_largest_budget               0.039743
+deepseek.topopt.teams_ahead_everywhere                  True
+deepseek.topopt.agents_ahead_everywhere                 False
+deepseek.topopt.max_abs_diff                            0.046978
+deepseek.kda.max_team                                   31.808591
+leader.start                                            7.012
+leader.at_takeover                                      60.251
+leader.at_last_post                                     67.927
+leader.end                                              73.054
+leader.coordination_hours                               [1.5513539094395108, 6.655881606671545]

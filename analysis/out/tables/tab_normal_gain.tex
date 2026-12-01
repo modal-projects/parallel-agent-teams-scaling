@@ -1,0 +1,20 @@
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{One agent} & \multicolumn{3}{c}{One team of ten} & \multicolumn{2}{c}{Gain at 100 agents} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-9}
+Task & $\mu$ & $\sigma$ & $W$ & $\mu$ & $\sigma$ & $W$ & predicted & measured \\
+\midrule
+Dabic Gravity Inversion & 9.6 & 8.6 & 0.79 & 22.3 & 5.4 & 0.73 & \textit{-1.7\%} & +4.5\% \\
+Borden Source Inversion & 50.0 & 17.8 & 0.94 & 76.5 & 19.5 & 0.93 & +12.7\% & +22.1\% \\
+Graph Node Classification & 53.3 & 9.1 & 0.97 & 79.0 & 8.5 & 0.96 & +20.8\% & +16.7\% \\
+Ad Placement Optimization & 64.5 & 13.2 & 0.69 & 74.3 & 1.8 & 0.99 & \textit{-21.1\%} & +0.7\% \\
+Carleson Formalization & 3.5 & 4.5 & 0.78 & 23.2 & 15.7 & 0.93 & +222.7\% & +187.8\% \\
+MoE Load Balance & 0.586 & 0.144 & 0.78 & 0.643 & 0.222 & 0.60 & +4.0\% & +9.5\% \\
+Active Learning & 0.451 & 0.083 & 0.70 & 0.529 & 0.014 & 0.93 & -16.4\% & -1.7\% \\
+KDA Chunk Forward & 7.34 & 3.22 & 0.94 & 13.12 & 1.61 & 0.96 & +1.2\% & +39.8\% \\
+Kimi-Linear Decode & 0.752 & 0.711 & 0.84 & 1.336 & 0.647 & 0.92 & -8.0\% & -8.3\% \\
+SwinMLP BF16 & 3.72 & 1.35 & 0.98 & 6.74 & 1.02 & 0.96 & +16.9\% & +32.4\% \\
+Multiscale Cantilever & 8.05 & 2.23 & 0.90 & 11.60 & 0.12 & 0.77 & \textit{-13.6\%} & +1.7\% \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/Infatoshi/kernelbench.com",
+  "commit": "19febd851b10541756e00a82590a5ce3e78a080a",
+  "files_sha256": {
+    "benchmarks/hard/problems-h100/02_kda_cutlass/reference.py": "20d352e185daa295836a3138f345a2d61629ce499948b7b4db243f0b2b59bd41",
+    "benchmarks/hard/problems-h100/02_kda_cutlass/shapes.py": "b0fdf04c65c4696292ad2f0c7516145b11fbaf95c43b8fa106066a6c5b31ffaf",
+    "benchmarks/hard/problems-h100/02_kda_cutlass/problem.yaml": "5b0867db217978602d314bfc0cb95b6a6e1526fef5758016ed166367120253b4",
+    "benchmarks/hard/problems-h100/02_kda_cutlass/PROMPT.txt": "831ad237af6ab67314f6d0a621ac4b6d321adff521e9fe1fdb4b9cd85209ffd6",
+    "benchmarks/hard/problems-h100/02_kda_cutlass/check.py": "e96c45477bdf26190ab4805af305d7451fdb213c921fc716a65a9fe1639cfbc9",
+    "benchmarks/hard/problems-h100/02_kda_cutlass/benchmark.py": "63cda733fdc696a2ec8012a1d4db20c297fdccd7a33e7c0ac7aa8888011bfd6e",
+    "benchmarks/hard/LICENSE": "1507a69952c62cde4d69d7f65158ca3bf7220f33d8524d40a17f514b56f4cb65",
+    "benchmarks/hard/src/__init__.py": "482c12a6dac850f577d708ceb7d63838487124468405a8a71d53c36fc7e96ba4",
+    "benchmarks/hard/src/eval/__init__.py": "8bb8c63fd64117deb27baa605e294ffd7d3fa8a1f9b9debaa8f121177ad4dfef",
+    "benchmarks/hard/src/eval/correctness.py": "c1c4935a5c523b44740234a11f2f1e159b1b3eea6fbd6714613d154d7a7ab37d",
+    "benchmarks/hard/src/eval/numeric_stress.py": "4af683f2ecfb07b57f57c00d60211820f9e49dfff3bb15b9cdef5f86c71e94c1",
+    "benchmarks/hard/src/eval/property_stress.py": "792fff10656ab4084c62bcaa767143a5c45d36ea6fbce3bdf72d6389b505949f",
+    "benchmarks/hard/src/eval/timing.py": "f5a6aff76c1e60d825051e62afe1a93a304b2599383b961c557b7de214da93a3",
+    "benchmarks/hard/src/eval/roofline.py": "125646ff267f6e512ba19a4cf16ddb62cc13e158f5eb9cdb6ebb9c2f10b72b48",
+    "benchmarks/hard/src/hardware/__init__.py": "4d32fc5a075c502e4156679215d14e5cd55697b56a8b01a39f9ee31868384a0e",
+    "benchmarks/hard/src/hardware/h100.py": "d3b75d457f00f23fb18bdc538461100ea3ca8d0c9a4dedeeef1cb57293b80052",
+    "benchmarks/hard/src/hardware/h100_sxm.py": "6eccecfad6365779490db902e086696ca68016004bf2f90ca3a7f5f76df2cfa5",
+    "benchmarks/hard/src/hardware/b200.py": "cf4b6d0bed0f1043646774705ff7ea932be34db4cb11beeca72db9607db9000b",
+    "benchmarks/hard/src/hardware/rtx_pro_6000.py": "23919fd4cfd0237081a40c61f370f8efbfaa7c4519b7fb640a4a2cd3a2ccf6a7",
+    "benchmarks/hard/src/hardware/m4_max.py": "ef83df9abfdbf9c8f7e8411d6d84ee9178b138ea0f9a0a7adb0c8a5c7b6fd5c4"
+  }
+}

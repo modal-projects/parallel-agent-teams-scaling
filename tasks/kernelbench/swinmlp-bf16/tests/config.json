@@ -1,0 +1,27 @@
+{
+  "input_shape": [
+    10,
+    3,
+    224,
+    224
+  ],
+  "atol": 0.01,
+  "rtol": 0.01,
+  "relative_l2_limit": 0.01,
+  "weight_seeds": [
+    1709,
+    20260905
+  ],
+  "correctness_variants": [
+    "standard",
+    "large",
+    "small",
+    "negated",
+    "normal",
+    "zero",
+    "nearly_constant"
+  ],
+  "warmups": 5,
+  "timing_trials": 20,
+  "evaluation_timeout_s": 1200
+}

@@ -1,0 +1,17 @@
+# A team end-to-end check: two agents sharing a forum for 20 minutes, on Modal. Teams need the Modal
+# backend and the deployed channel service, so run `agentteams init` first. Needs ANTHROPIC_API_KEY.
+# It costs two sandboxes and two CPU graders for 20 minutes, plus the agents' model tokens.
+#   agentteams run experiments/smoke_team.yaml
+# To check your own model server instead, replace the agent block with:
+#   agent: {cli: claude, model: Qwen/Qwen3.8-27B, base_url: "${QWEN_BASE_URL}", websearch: false}
+name: smoke_team
+backend: modal
+tasks: [topopt/multiscale-cantilever]
+agent:
+  cli: claude
+  model: claude-sonnet-5-5
+  websearch: false
+agent_timeout_s: 1200
+team:
+  size: 2
+  channel: forum

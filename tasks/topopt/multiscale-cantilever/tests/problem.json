@@ -1,0 +1,41 @@
+{
+  "name": "multiscale-cantilever-v1",
+  "description": "Cantilever 320x160 (2:1), clamped along the whole left edge, unit downward load spread over three nodes at the right-edge mid-height. 16x8 macro cells of 20x20 elements. Minimise compliance under a 30% global volume cap and a 60% per-cell local volume cap.",
+  "nelx": 320,
+  "nely": 160,
+  "cell": 20,
+  "volfrac_max": 0.3,
+  "local_volfrac_max": 0.6,
+  "min_feature": 2,
+  "E0": 1.0,
+  "Emin": 1e-09,
+  "nu": 0.3,
+  "supports": [
+    {
+      "edge": "left",
+      "dofs": "xy"
+    }
+  ],
+  "loads": [
+    {
+      "x": 320,
+      "y": 79,
+      "fx": 0.0,
+      "fy": -0.3333333333333333
+    },
+    {
+      "x": 320,
+      "y": 80,
+      "fx": 0.0,
+      "fy": -0.3333333333333333
+    },
+    {
+      "x": 320,
+      "y": 81,
+      "fx": 0.0,
+      "fy": -0.3333333333333333
+    }
+  ],
+  "C_ref": 1163.2287298016286,
+  "reference": "starter.py lattice: 3-px bars centred on every interior 20-px cell boundary + 2-px pads along the domain edges (volume 0.2854; cells 0.2775 interior / 0.36 corners); score 1.0 by definition"
+}

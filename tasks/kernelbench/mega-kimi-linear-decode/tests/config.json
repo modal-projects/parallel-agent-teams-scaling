@@ -1,0 +1,8 @@
+{
+  "task": "mega-kimi-linear-decode",
+  "problem": "02_kimi_linear_decode",
+  "mega": true,
+  "num_shapes": 3,
+  "check_timeout_s": 1800,
+  "benchmark_timeout_s": 1200
+}

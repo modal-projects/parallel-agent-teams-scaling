@@ -1,0 +1,27 @@
+schema_version = "1.1"
+[task]
+name = "kernelbench/swinmlp-bf16"
+artifact = "/app/best/solution.py"
+[metadata]
+category = "kernel-optimization"
+upstream_commit = "3fdf6fec7372a4d0cb682635f00e7bdcbc55d50e"
+protocol = "forum-swinmlp-bf16-v2"
+precision = "bf16"
+level = 3
+problem_id = 29
+[agent]
+timeout_sec = 7200
+[environment]
+cpus = 4
+memory_mb = 16384
+gpus = 0
+allow_internet = true          # Harbor-format field, not read by agentteams: sandboxes are offline unless agent.internet is set
+build_timeout_sec = 1800
+[verifier]
+timeout_sec = 1500
+[verifier.resources]
+cpus = 8
+memory_mb = 65536
+gpus = 1
+gpu_type = "H100!"      # exact-pin: Modal upgrades a plain "H100" to H200 and the
+                        # worker's hardware() gate then voids every evaluation
